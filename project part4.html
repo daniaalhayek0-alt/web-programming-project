@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore the natural wonders and historical attractions of Haql El Azime and Dannieh region">
+  <title>Attractions of Haql El Azime | Natural & Historical Sites</title>
+  
+  <link rel="stylesheet" href="project1.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <a href="project 1 this.html" class="logo">Haql El Azime</a>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="project 1 this.html">Home</a></li>
+          <li><a href="project 2.html">Agriculture</a></li>
+          <li><a href="project part3.html">Culture</a></li>
+          <li><a href="project part4.html">Attractions</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="breadcrumbs container">
+    <a href="project 1 this.html">Home</a>
+    <span>/</span>
+    <a href=" project part4.html">Attractions</a>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h1 id="explore">Explore Haql El Azime & Dannieh</h1>
+      
+      <div class="video-container">
+        <video controls poster="video-poster.jpg">
+          <source src="haql el azime.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+
+      <div class="card">
+        <div class="card-body">
+          <h2>Natural Wonders</h2>
+          <p>Places in Haql El Azime are all natural historical places which makes them more interesting. Let's see some of these remarkable sites.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-body">
+          <h3 id="cave">The Zahlan Cave</h3>
+          <p>A natural cave containing numerous halls, cavities, narrow and wide reefs, structures, and halls carved by nature and transformed into horizontal and vertical catacombs interspersed with fresh, lime-saturated water. Estimated to be millions of years old, this cave is distinguished by its world of arches, vaults, and domes decorated with sculptures, shapes, and wondrous natural formations.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-body">
+          <h3 id="waterfall">Waterfalls & Rivers</h3>
+          <p>We also have natural waterfalls and rivers that distinguish us, as they are the basis of all our various agricultural activities. These water sources not only support our agriculture but also create beautiful landscapes that attract visitors.</p>
+        </div>
+      </div>
+	  <!-- Replace the existing Zahlan Cave/River/Waterfall section -->
+	  
+
+      <div class="gallery">
+        <div class="gallery-item">
+          <img src="zahlan cave.jpeg" alt="Zahlan Cave" class="gallery-img">
+          <div class="gallery-caption">Zahlan Cave</div>
+        </div>
+        <div class="gallery-item">
+          <img src="river.jpeg" alt="River" class="gallery-img">
+          <div class="gallery-caption">Natural River</div>
+        </div>
+        <div class="gallery-item">
+          <img src="waterfall.jpeg" alt="Waterfall" class="gallery-img">
+          <div class="gallery-caption">Beautiful Waterfall</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-body">
+          <h2>Dannieh Historical Places</h2>
+          <p>Dannieh contains very pretty natural and visited places that complement the attractions of our region.</p>
+          
+          <ol class="attractions-list">
+            <li><strong>Qornet As-Sawda:</strong> The highest peak in the Middle East, located in Dannieh.</li>
+            <li><strong>Wadi Jahannam:</strong> The deepest valley in Lebanon.</li>
+            <li><strong>Zahlan Grotto:</strong> The second largest cave in Lebanon after Jeita Grotto.</li>
+            <li id="bridge"><strong>The Highest Bridge:</strong> In the Middle East, at 180 meters.</li>
+            <li><strong>Oyoun As-Samak Lake and Waterfall:</strong> Considered one of the most beautiful natural sites in Lebanon.</li>
+            <li><strong>Krak des Chevaliers (Kalak Al-Hosn):</strong> In the Safira area.</li>
+            <li id="airplane"><strong>Bridge Above the Clouds:</strong> At the summit of Jabal Al-Arbaeen, 300 meters high and 20 meters long.</li>
+            <li id="place"><strong>Dream Palace:</strong> A unique attraction in the region.</li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="gallery">
+        <div class="gallery-item">
+          <img src="airplane.jpeg" alt="Bridge above clouds" class="gallery-img">
+          <div class="gallery-caption">Bridge Above the Clouds</div>
+        </div>
+        <div class="gallery-item">
+          <img src="bridge.jpeg" alt="High bridge" class="gallery-img">
+          <div class="gallery-caption">Highest Bridge in ME</div>
+        </div>
+        <div class="gallery-item">
+          <img src="dreamplace.jpeg" alt="Dream Palace" class="gallery-img">
+          <div class="gallery-caption">Dream Palace</div>
+        </div>
+      </div>
+
+   <div class="card">
+  <div class="card-body">
+    <h2>Share Your Experience & Join Our Community</h2>
+
+    <form id="combinedForm" class="contact-form">
+      <!-- Star Rating -->
+      <div class="rating">
+        <span class="rating-star" onclick="setRating(1)">★</span>
+        <span class="rating-star" onclick="setRating(2)">★</span>
+        <span class="rating-star" onclick="setRating(3)">★</span>
+        <span class="rating-star" onclick="setRating(4)">★</span>
+        <span class="rating-star" onclick="setRating(5)">★</span>
+      </div>
+      <p id="rating-result" style="text-align: center; margin-top: 1rem;"></p>
+
+      <!-- User Info -->
+      <div class="form-group">
+        <input type="text" id="username" placeholder="Your Name" required>
+        <span id="nameError" class="error" style="color:red;"></span>
+      </div>
+      <div class="form-group">
+        <input type="email" id="email" placeholder="Your Email" required>
+      </div>
+      <div class="form-group">
+        <textarea id="comment" placeholder="Write your comment here..." required></textarea>
+      </div>
+      <div class="form-group">
+        <input type="text" id="phone" placeholder="Phone (+961-XXX-XXX)" required>
+        <span id="phoneError" class="error" style="color:red;"></span>
+      </div>
+      <div class="form-group">
+        <input type="password" id="password" placeholder="Password" required>
+      </div>
+      <div class="form-group">
+        <input type="password" id="confirmPassword" placeholder="Confirm Password" required>
+        <span id="passError" class="error" style="color:red;"></span>
+      </div>
+
+      <button type="submit" class="btn">Submit</button>
+      <p id="formResult" style="color:green; font-weight: bold; margin-top: 1rem;"></p>
+    </form>
+  </div>
+</div>
+
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-about">
+          <div class="footer-logo">Haql El Azime</div>
+          <p>A beautiful village known for its rich culture, kind people, and scenic landscapes in the north of Lebanon.</p>
+		  </footer>
+		  <script>
+  let currentRating = 0;
+
+  function setRating(stars) {
+    currentRating = stars;
+    const starElements = document.querySelectorAll('.rating-star');
+    starElements.forEach((star, index) => {
+      star.classList.toggle('checked', index < stars);
+    });
+    document.getElementById('rating-result').innerText = `You rated this page ${stars} star(s)!`;
+  }
+
+  document.getElementById('combinedForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+
+    const name = document.getElementById('username').value.trim();
+    const email = document.getElementById('email').value.trim();
+    const comment = document.getElementById('comment').value.trim();
+    const phone = document.getElementById('phone').value.trim();
+    const password = document.getElementById('password').value;
+    const confirm = document.getElementById('confirmPassword').value;
+
+    const nameError = document.getElementById('nameError');
+    const phoneError = document.getElementById('phoneError');
+    const passError = document.getElementById('passError');
+    const formResult = document.getElementById('formResult');
+
+    nameError.textContent = '';
+    phoneError.textContent = '';
+    passError.textContent = '';
+    formResult.textContent = '';
+
+    let valid = true;
+
+    if (!/^[A-Za-z\s]+$/.test(name)) {
+      nameError.textContent = 'Name should contain only letters.';
+      valid = false;
+    }
+
+    if (!/^\+961-\d{3}-\d{3}$/.test(phone)) {
+      phoneError.textContent = 'Phone must be in format +961-XXX-XXX.';
+      valid = false;
+    }
+
+    if (password !== confirm) {
+      passError.textContent = 'Passwords do not match.';
+      valid = false;
+    }
+
+    if (valid) {
+      formResult.textContent = `Thank you, ${name}! Your comment, rating, and info have been submitted successfully.`;
+    }
+  });
+</script>
+
+ </body>
+ </html>
+		
